@@ -17,6 +17,12 @@ export default {
       type: 'slug',
       options: { source: 'title' },
     },
+     {
+ name: 'sortOrder',
+ title: "Ordre d'affichage (page d'accueil)",
+ type: 'number',
+ description: "Position du projet sur le site, en nombre entier : 1 = premier, 2 = deuxième, 3 = troisième… Les projets sans numéro passent après ceux qui en ont un. Laisse vide pour ne pas toucher à l'ordre.",
+ },
     { name: 'videoFile', title: 'Vidéo Vignette (Page Accueil)', type: 'file', options: { accept: 'video/mp4' } },
     { name: 'image', title: 'Image Vignette (Page Accueil)', type: 'image', options: { hotspot: true } },
     
